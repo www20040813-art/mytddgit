@@ -14,6 +14,7 @@ private slots:
     void MyFormula4();
     void MyFormula5();
     void MyFormula10();
+    void MyFormula11();
 
 
 };
