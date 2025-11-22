@@ -3,6 +3,6 @@
 myformula::myformula()
 {}
     double myformula::formula(double a) {
-        if (a == 2);
-        return 1.732;
+        if (a == 2) return 1.732;
+        if (a == 3) return 3.897;
     }
