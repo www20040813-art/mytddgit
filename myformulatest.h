@@ -1,11 +1,15 @@
 #ifndef MYFORMULATEST_H
 #define MYFORMULATEST_H
 
+#include <QObject>
 
-class myformulatest
+class MyformulaTest : public QObject
 {
+    Q_OBJECT
 public:
-    myformulatest();
+    explicit MyformulaTest(QObject *parent = nullptr);
+private slots:
+    void MyFormula2();
 };
 
 #endif // MYFORMULATEST_H
