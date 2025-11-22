@@ -11,6 +11,8 @@ public:
 private slots:
     void MyFormula2();
     void MyFormula3();
+    void MyFormula4();
+
 };
 
 #endif // MYFORMULATEST_H
