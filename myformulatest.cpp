@@ -16,3 +16,6 @@ void MyformulaTest::MyFormula4(){
 void MyformulaTest::MyFormula5(){
     QCOMPARE(10.825317547305483, myformula::formula(5.0));
 }
+void MyformulaTest::MyFormula10(){
+    QCOMPARE(43.30127018922193, myformula::formula(10.0));
+}
